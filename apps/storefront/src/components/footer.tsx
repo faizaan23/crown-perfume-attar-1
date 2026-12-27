@@ -219,21 +219,15 @@ export function Footer() {
                   Product Reels &amp; Reviews
                 </Link>
               </li>
-              <li>
-                <Link href="/shipping" className="hover:text-[var(--color-gold)] transition-colors">
-                  Shipping &amp; Delivery Policy
-                </Link>
-              </li>
-              <li>
-                <Link href="/returns" className="hover:text-[var(--color-gold)] transition-colors">
-                  Returns, Refunds &amp; Damage
-                </Link>
-              </li>
-              <li>
-                <Link href="/legal" className="hover:text-[var(--color-gold)] transition-colors">
-                  Terms, Privacy &amp; Grievance
-                </Link>
-              </li>
+              <li><Link href="/about" className="hover:text-[var(--color-gold)] transition-colors">About Us</Link></li>
+              <li><Link href="/contact" className="hover:text-[var(--color-gold)] transition-colors">Contact</Link></li>
+              <li><Link href="/faq" className="hover:text-[var(--color-gold)] transition-colors">FAQ</Link></li>
+              <li><Link href="/guides" className="hover:text-[var(--color-gold)] transition-colors">Guides</Link></li>
+              <li><Link href="/shipping" className="hover:text-[var(--color-gold)] transition-colors">Shipping &amp; Delivery</Link></li>
+              <li><Link href="/returns" className="hover:text-[var(--color-gold)] transition-colors">Returns &amp; Damage</Link></li>
+              <li><Link href="/privacy" className="hover:text-[var(--color-gold)] transition-colors">Privacy Policy</Link></li>
+              <li><Link href="/terms" className="hover:text-[var(--color-gold)] transition-colors">Terms &amp; Conditions</Link></li>
+              <li><Link href="/legal" className="hover:text-[var(--color-gold)] transition-colors">Legal &amp; Grievance</Link></li>
               <li>
                 <span className="text-[var(--color-ivory)]/70">
                   Safe & Tamper-Proof Packaging

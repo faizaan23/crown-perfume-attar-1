@@ -74,38 +74,6 @@ export default function RootLayout({
     <html lang="en" className={`dark scroll-smooth ${cormorant.variable} ${montserrat.variable}`}>
       <head>
         <link rel="dns-prefetch" href="https://wa.me" />
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify({
-              '@context': 'https://schema.org',
-              '@graph': [
-                {
-                  '@type': 'Organization',
-                  name: 'Crown Perfume & Attar',
-                  url: SITE_URL,
-                  telephone: '+91-9825140115',
-                  logo: `${SITE_URL}/brand/crown-logo-hd.jpg`,
-                  address: {
-                    '@type': 'PostalAddress',
-                    addressLocality: 'Shahibaug, Ahmedabad',
-                    addressRegion: 'Gujarat',
-                    addressCountry: 'IN',
-                  },
-                  sameAs: [
-                    'https://www.instagram.com/saiyedfaizan23/',
-                    'https://wa.me/919825140115',
-                  ],
-                },
-                {
-                  '@type': 'WebSite',
-                  name: 'Crown Perfume & Attar',
-                  url: SITE_URL,
-                },
-              ],
-            }).replace(/</g, '\\u003c'),
-          }}
-        />
       </head>
       <body className="min-h-screen bg-[var(--color-emerald)] text-[var(--color-ivory)] antialiased selection:bg-[var(--color-gold)]/30">
         <LayoutShell>{children}</LayoutShell>

@@ -1,6 +1,8 @@
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { SIGNATURE_FRAGRANCES } from '@crown/commerce-domain';
+import { SHIPPING } from '../../../data/shipping';
+import { BUSINESS } from '../../../data/business';
 import { ProductDetailClient } from './product-detail-client';
 
 export function generateStaticParams() {
@@ -97,6 +99,7 @@ export default async function ProductPage({
       },
       {
         '@type': 'Product',
+        '@id': `${baseUrl}/products/${slug}#product`,
         name,
         description: item.product.description,
         image: `${baseUrl}${item.product.imageUrl}`,
@@ -105,7 +108,40 @@ export default async function ProductPage({
           '@type': 'Offer',
           priceCurrency: 'INR',
           price: priceINR,
+          itemCondition: 'https://schema.org/NewCondition',
           url: `${baseUrl}/products/${slug}`,
+          seller: { '@id': `${BUSINESS.siteUrl}/#organization` },
+          shippingDetails: SHIPPING.zones.map((z) => {
+            const [minT, maxT] = z.transitBusinessDays.match(/\d+/g)?.map(Number) ?? [1, 2];
+            return {
+              '@type': 'OfferShippingDetails',
+              name: z.label,
+              shippingRate: {
+                '@type': 'MonetaryAmount',
+                value: z.baseInrUpTo500g,
+                currency: 'INR',
+              },
+              shippingDestination: {
+                '@type': 'DefinedRegion',
+                addressCountry: 'IN',
+              },
+              deliveryTime: {
+                '@type': 'ShippingDeliveryTime',
+                handlingTime: {
+                  '@type': 'QuantitativeValue',
+                  minValue: SHIPPING.handlingDaysMin,
+                  maxValue: SHIPPING.handlingDaysMax,
+                  unitCode: 'DAY',
+                },
+                transitTime: {
+                  '@type': 'QuantitativeValue',
+                  minValue: minT,
+                  maxValue: maxT,
+                  unitCode: 'DAY',
+                },
+              },
+            };
+          }),
         },
       },
       {
