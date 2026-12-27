@@ -16,6 +16,7 @@
     "cf-typegen": "npm run cf-typegen --workspace=@crown/storefront",
     "test": "node --experimental-strip-types tests/design-tokens.test.mjs && node --experimental-strip-types tests/money.test.mjs && node --experimental-strip-types tests/commerce-domain.test.mjs",
     "validate:crown": "node scripts/validate-crown.mjs",
+    "generate:feeds": "node scripts/generate-feeds.mjs",
     "typecheck": "npm run typecheck --workspaces --if-present",
     "lint": "npm run lint --workspaces --if-present"
   },
