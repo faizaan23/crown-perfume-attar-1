@@ -62,7 +62,7 @@ export function Footer() {
                 Best Price
               </h4>
               <p className="text-[11px] text-[var(--color-ivory)]/70">
-                Direct shop prices from ₹300
+                Listed prices from ₹300
               </p>
             </div>
           </div>
@@ -191,7 +191,7 @@ export function Footer() {
                 </Link>
               </li>
               <li>
-                <Link href="/products/keswa-attar-10ml" className="hover:text-[var(--color-gold)] transition-colors">
+                <Link href="/products/kiswah-attar-10ml" className="hover:text-[var(--color-gold)] transition-colors">
                   Kiswah Attar (₹300)
                 </Link>
               </li>
@@ -260,12 +260,6 @@ export function Footer() {
             <span className="font-serif text-[11px] tracking-wider text-[var(--color-gold)]/90">
               Crafted &amp; Engineered by <strong className="text-[#F5DE96] font-semibold">Famona AI</strong> — Intelligent Digital Commerce
             </span>
-            <Link
-              href="/admin"
-              className="text-[10px] uppercase tracking-widest text-[var(--color-ivory)]/45 hover:text-[var(--color-gold)] transition-colors"
-            >
-              Owner Portal
-            </Link>
           </div>
         </div>
       </div>

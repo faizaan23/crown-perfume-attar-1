@@ -6,6 +6,14 @@ const nextConfig: NextConfig = {
   images: {
     formats: ['image/avif', 'image/webp'],
   },
+  async redirects() {
+    return [
+      { source: '/products/gucci-guilty-attar-10ml', destination: '/products/guilty-attar-10ml', permanent: true },
+      { source: '/products/aventis-imperial-perfume-50ml', destination: '/products/ca-5-perfume-50ml', permanent: true },
+      { source: '/products/crown-sovereign-1m-perfume-50ml', destination: '/products/millionnaire-perfume-50ml', permanent: true },
+      { source: '/products/keswa-attar-10ml', destination: '/products/kiswah-attar-10ml', permanent: true },
+    ];
+  },
   async headers() {
     return [
       {

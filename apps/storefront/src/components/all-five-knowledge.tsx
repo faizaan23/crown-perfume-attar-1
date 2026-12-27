@@ -14,8 +14,8 @@ const FAQS = [
     a: 'The ₹786 Arabic Combo includes any three eligible 10ml alcohol-free attars from our ₹300–₹350 range (for example: Ameer Al Oud, Zohrana, Shaya, Hajre Aswad, White Oud, or Kiswah). ₹400+ reserve attars are quoted separately on WhatsApp (9825140115).',
   },
   {
-    q: 'Are Crown attars alcohol-free and suitable for daily prayers?',
-    a: 'Yes. All Crown Perfume & Attar attar oils—including Hajre Aswad, Kiswah, Rawdha, Chishtya Bland, and Mukhalat—are alcohol-free and suitable for daily wear and prayer.',
+    q: 'Are Crown attars alcohol-free?',
+    a: 'Yes. Crown attar oils—including Hajre Aswad, Kiswah, Rawdha, Chishtya Bland, and Mukhalat—are alcohol-free.',
   },
   {
     q: 'How do I place an order with Crown Perfume & Attar?',
@@ -90,7 +90,7 @@ export function AllFiveKnowledgeSection() {
                 <tr>
                   <td className="px-4 py-3 font-semibold text-white">50ml Spray Perfumes</td>
                   <td className="px-4 py-3 text-[#D4AF37] font-semibold">₹500 – ₹800</td>
-                  <td className="px-4 py-3">50ml Eau de Parfum / EDT</td>
+                  <td className="px-4 py-3">50ml Spray Perfume</td>
                   <td className="px-4 py-3">Legend 7, Floral, Hawas 9, SRK, Crown Imperial</td>
                 </tr>
                 <tr>

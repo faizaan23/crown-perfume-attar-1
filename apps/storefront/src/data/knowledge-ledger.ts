@@ -8,7 +8,7 @@ const fmt = (paise: number) => `₹${Math.round(paise / 100)}`;
 export const KNOWLEDGE_LEDGER = {
   brand: 'Crown Perfume & Attar',
   owner: 'Saiyed Mohammed Faizan',
-  location: 'Ahmedabad, Gujarat, India',
+  location: 'Shahibaug, Ahmedabad, Gujarat, India',
   whatsapp: '9825140115',
   whatsappIntl: '+91 9825140115',
   whatsappUrl: 'https://wa.me/919825140115',
@@ -18,7 +18,7 @@ export const KNOWLEDGE_LEDGER = {
     model: 'WhatsApp-first enquiry (no online payment gateway, no website checkout, no GST invoice).',
     fancyBottleExtraInr: 50,
     freeDeliveryThresholdInr: 1999,
-    shipping: 'Pan-India carefully packed courier dispatch from Ahmedabad, Gujarat. Payment options, delivery charge, dispatch timeline, and damaged/leaking bottle assistance are confirmed on WhatsApp.',
+    shipping: 'Shipping starts at ₹99 minimum (not a flat rate). Exact delivery charge and dispatch details are confirmed on WhatsApp (9825140115).',
   },
   counts: {
     perfumes: perfumes.length,

@@ -47,7 +47,7 @@ export function GET() {
       },
       {
         q: 'Are Crown attars alcohol-free?',
-        a: 'Yes. All Crown concentrated attar oils are 100% alcohol-free and suitable for daily wear and prayer.',
+        a: 'Yes. Crown attar oils are alcohol-free for customers who prefer alcohol-free fragrance.',
       },
     ],
   };

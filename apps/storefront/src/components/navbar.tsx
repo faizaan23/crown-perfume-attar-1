@@ -50,25 +50,25 @@ export function Navbar({ onOpenConcierge: _onOpenConcierge }: NavbarProps) {
         {/* Desktop Navigation */}
         <nav className="hidden items-center gap-6 lg:flex">
           <Link
-            href="/#catalog"
+            href="/perfumes"
             className="text-xs font-medium uppercase tracking-wider text-[var(--color-ivory)]/80 transition-colors hover:text-[var(--color-gold)]"
           >
-            50ml Perfumes
+            Perfumes
           </Link>
 
           <Link
-            href="/#catalog"
+            href="/attars"
             className="text-xs font-medium uppercase tracking-wider text-[var(--color-ivory)]/80 transition-colors hover:text-[var(--color-gold)]"
           >
-            10ml Attars
+            Attars
           </Link>
 
           <Link
-            href="/#combostudio"
+            href="/combos"
             className="inline-flex items-center gap-1 rounded-full border border-[var(--color-gold)]/40 bg-[var(--color-gold)]/10 px-2.5 py-0.5 text-xs font-bold uppercase tracking-wider text-[var(--color-gold)] transition-all hover:bg-[var(--color-gold)] hover:text-black"
           >
             <Crown className="h-3 w-3" />
-            <span>Combo Studio ₹786</span>
+            <span>Combos</span>
           </Link>
 
           <Link

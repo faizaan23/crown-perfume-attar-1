@@ -269,13 +269,15 @@ export function ProductDetailClient({ slug }: { slug: string }) {
               {/* Direct WhatsApp & Call Ordering Options */}
               <div className="mt-3 flex w-full flex-col gap-2.5 sm:flex-row">
                 <a
-                  href={`https://wa.me/919825140115?text=${encodeURIComponent(`Hello Crown Perfume & Attar, I would like to order: ${product.name} (${selectedVariant.title}) x ${quantity} for ${formatINR(selectedVariant.priceInPaise * quantity)}.`)}`}
+                  href={`https://wa.me/919825140115?text=${encodeURIComponent(
+                    `Hello Crown Perfume & Attar, I would like to enquire about:\n- Product: ${product.name}\n- Size: ${selectedVariant.format}\n- Displayed price: ${formatINR(selectedVariant.priceInPaise)}\n- Quantity: ${quantity}\n- Link: https://crownperfumeandattar.com/products/${product.slug}\n\nPlease confirm availability, final price, and shipping.`
+                  )}`}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex flex-1 items-center justify-center gap-2 rounded-full border border-[#25D366] bg-[#25D366]/15 px-6 py-3 text-xs font-bold uppercase tracking-wider text-[#25D366] shadow-sm hover:bg-[#25D366] hover:text-white transition-all"
                 >
                   <MessageCircle className="h-4 w-4" />
-                  <span>Order on WhatsApp (9825140115)</span>
+                  <span>Enquire on WhatsApp (9825140115)</span>
                 </a>
                 <a
                   href="tel:+919825140115"

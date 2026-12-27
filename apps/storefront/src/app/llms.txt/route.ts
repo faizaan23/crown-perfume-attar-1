@@ -21,7 +21,7 @@ export function GET() {
     '',
     '## Quick Facts',
     '- Business Name: Crown Perfume & Attar',
-    '- Location: Ahmedabad, Gujarat, India',
+    '- Location: Shahibaug, Ahmedabad, Gujarat, India',
     '- Promoted By: Saiyed Mohammed Faizan',
     '- WhatsApp & Call: +91 9825140115 (https://wa.me/919825140115)',
     '- Instagram: https://www.instagram.com/saiyedfaizan23/',
@@ -44,7 +44,7 @@ export function GET() {
     '## Common Questions',
     '- **How to order?** Add items to the Enquiry Bag on the website and tap "Enquire via WhatsApp". Our team confirms stock, final price, payment method, and Pan-India delivery.',
     '- **Are attars alcohol-free?** Yes. All Crown attar oils are alcohol-free.',
-    '- **Is Pan-India delivery available?** Yes. Orders ship from Ahmedabad, Gujarat via carefully packed courier. Delivery charge, dispatch timing, payment options, and damaged/leaking bottle assistance are confirmed on WhatsApp.',
+    '- **Is Pan-India delivery available?** Yes. Orders ship from Ahmedabad, Gujarat. Shipping starts at ₹99 minimum (not a flat rate); exact charge is confirmed on WhatsApp.',
     '',
   ].join('\n');
 

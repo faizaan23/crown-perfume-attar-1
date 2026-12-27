@@ -31,6 +31,11 @@ export async function generateMetadata({
       description,
       images: [{ url: item.product.imageUrl, alt: item.product.posterName }],
     },
+    twitter: {
+      card: 'summary_large_image',
+      title,
+      description,
+    },
   };
 }
 
@@ -47,7 +52,19 @@ export default async function ProductPage({
   const format = item.variants[0]?.format ?? '';
   const priceINR = Math.round((item.variants[0]?.priceInPaise ?? 0) / 100);
   const isAttar = item.product.category === 'attar_10ml';
-  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://crown-perfume-attar.vercel.app';
+  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://crownperfumeandattar.com';
+  const categoryPath =
+    item.product.category === 'perfume_50ml'
+      ? '/perfumes'
+      : item.product.category === 'attar_10ml'
+        ? '/attars'
+        : '/combos';
+  const categoryName =
+    item.product.category === 'perfume_50ml'
+      ? 'Perfumes'
+      : item.product.category === 'attar_10ml'
+        ? 'Attars'
+        : 'Combos';
   const topNotes = item.product.notes.top.join(', ');
   const heartNotes = item.product.notes.heart.join(', ');
   const baseNotes = item.product.notes.base.join(', ');
@@ -71,6 +88,14 @@ export default async function ProductPage({
     '@context': 'https://schema.org',
     '@graph': [
       {
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Home', item: `${baseUrl}/` },
+          { '@type': 'ListItem', position: 2, name: categoryName, item: `${baseUrl}${categoryPath}` },
+          { '@type': 'ListItem', position: 3, name, item: `${baseUrl}/products/${slug}` },
+        ],
+      },
+      {
         '@type': 'Product',
         name,
         description: item.product.description,
@@ -80,7 +105,6 @@ export default async function ProductPage({
           '@type': 'Offer',
           priceCurrency: 'INR',
           price: priceINR,
-          availability: 'https://schema.org/InStock',
           url: `${baseUrl}/products/${slug}`,
         },
       },
