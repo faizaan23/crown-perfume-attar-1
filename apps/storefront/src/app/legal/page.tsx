@@ -2,10 +2,26 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { SELLER_DISCLOSURES } from '../../data/policies';
 
+const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://crownperfumeandattar.com';
+
 export const metadata: Metadata = {
   title: 'Legal, Privacy, Terms & Grievance Redressal | Crown Perfume & Attar',
   description:
     'Terms & Conditions, Privacy Policy, seller disclosures, grievance redressal, and product disclaimers for Crown Perfume & Attar.',
+  alternates: { canonical: `${baseUrl}/legal` },
+  openGraph: {
+    title: 'Legal, Privacy, Terms & Grievance Redressal | Crown Perfume & Attar',
+    description:
+      'Terms & Conditions, Privacy Policy, seller disclosures, and grievance redressal for Crown Perfume & Attar.',
+    url: `${baseUrl}/legal`,
+    images: [{ url: '/brand/crown-logo-hd.jpg', alt: 'Crown Perfume & Attar' }],
+    type: 'website',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Legal, Privacy, Terms & Grievance Redressal | Crown Perfume & Attar',
+    description: 'Terms, privacy, seller disclosures, and grievance redressal for Crown Perfume & Attar.',
+  },
 };
 
 export default function LegalPage() {
@@ -19,7 +35,7 @@ export default function LegalPage() {
           Legal Information &amp; Compliance
         </h1>
         <p className="mt-3 rounded-xl border border-[var(--color-gold)]/40 bg-[var(--color-emerald)] p-4 text-xs font-semibold">
-          {SELLER_DISCLOSURES.draftNotice}
+          {SELLER_DISCLOSURES.supportNotice}
         </p>
       </div>
 

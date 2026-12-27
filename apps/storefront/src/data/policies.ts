@@ -9,10 +9,10 @@
 export const SHIPPING_POLICY_CONFIG = {
   notice:
     'Shipping charges and delivery estimates will be confirmed by Crown before your purchase is accepted.',
-  calculationMethod: 'Owner-quoted per destination, package weight, and actual courier rate (pending owner confirmation).',
+  calculationMethod: 'Starts at ₹99 minimum (not a flat rate). Exact charge confirmed on WhatsApp by destination and parcel weight.',
   supportedRegions: 'India (exact PIN code serviceability confirmed on WhatsApp prior to acceptance).',
   courierInfo: 'Owner-selected courier partner (to be supplied by owner).',
-  shippingCharges: 'Confirmed on WhatsApp before purchase acceptance. No hidden shipping or handling charges.',
+  shippingCharges: 'Starts at ₹99 minimum (not a flat rate). Exact shipping charge is confirmed on WhatsApp before purchase acceptance. No hidden charges.',
   dispatchEstimate: 'Confirmed on WhatsApp once availability is verified.',
   deliveryEstimate: 'Estimated separately from dispatch time before order acceptance.',
   returnShippingResponsibility:
@@ -83,15 +83,15 @@ export const RETURNS_POLICY_CONFIG = {
 } as const;
 
 export const SELLER_DISCLOSURES = {
-  legalSellerName: 'Crown Perfume & Attar (Promoted by Saiyed Mohammed Faizan)',
-  businessAddress: 'Ahmedabad, Gujarat, India [Full street address pending owner input]',
-  customerCareEmail: '[Pending owner input]',
+  legalSellerName: 'VAZIFDAR MOHAMMED FAIZAN FARUK (Crown Perfume&Attar)',
+  businessAddress: 'Shahibaug, Ahmedabad, Gujarat, India',
+  customerCareEmail: 'crownperfumeandattar@gmail.com',
   customerCarePhone: '+91 9825140115',
   whatsappUrl: 'https://wa.me/919825140115',
-  grievanceOfficerName: '[Pending owner input]',
-  grievanceOfficerContact: '+91 9825140115 [Dedicated email pending owner input]',
-  websiteUrl: 'https://crown-perfume-attar.vercel.app',
-  gstinStatus: 'Operating without GST registration (pending owner confirmation if threshold changes).',
-  draftNotice:
-    'DRAFT POLICY — Prepared using verified business information only. Unresolved fields are marked pending owner input. This page is not lawyer-approved legal advice; owner approval and legal review are required before final publication.',
+  grievanceOfficerName: 'Owner Desk — Crown Perfume & Attar',
+  grievanceOfficerContact: '+91 9825140115 (Instagram: @saiyedfaizan23)',
+  websiteUrl: 'https://crownperfumeandattar.com',
+  gstinStatus: 'WhatsApp-first enquiry storefront. Final pricing and terms are confirmed directly by Crown.',
+  supportNotice:
+    'For availability, final pricing, or support, contact Crown Perfume & Attar directly on WhatsApp (+91 9825140115). Shipping starts at ₹99 (not a flat rate).',
 } as const;

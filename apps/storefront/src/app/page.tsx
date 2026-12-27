@@ -266,7 +266,7 @@ export default function HomePage() {
                 </ThreeDTiltCard>
                 <ThreeDTiltCard maxTilt={10} scale={1.04} className="rounded-xl border border-[#C5A059]/40 bg-black/50 p-3.5 backdrop-blur-md">
                   <p className="font-serif text-xl font-bold text-[#D4AF37]">₹300 - ₹800</p>
-                  <p className="text-[10px] text-white/75 uppercase tracking-wider mt-0.5">Direct Shop Prices</p>
+                  <p className="text-[10px] text-white/75 uppercase tracking-wider mt-0.5">Listed Prices</p>
                 </ThreeDTiltCard>
                 <ThreeDTiltCard maxTilt={10} scale={1.04} className="rounded-xl border border-[#C5A059]/40 bg-black/50 p-3.5 backdrop-blur-md">
                   <p className="font-serif text-xl font-bold text-[#D4AF37]">₹786</p>
@@ -308,7 +308,7 @@ export default function HomePage() {
               The Sovereign Collection
             </h2>
             <p className="mt-2 text-xs sm:text-sm text-white/75 max-w-xl mx-auto">
-              Original Fragrance For Every Moment. No middleman markups. Every perfume and attar is bottled fresh and sealed in Gujarat by Saiyed Mohammed Faizan.
+              Original Fragrance For Every Moment. Browse our catalogue and confirm availability, final price, and shipping on WhatsApp.
             </p>
 
             {/* Master Catalog Presentation Switcher */}

@@ -95,7 +95,7 @@ export const SIGNATURE_FRAGRANCES: SeedProductWithVariants[] = [
       posterName: 'Legend 7',
       arabicName: 'تاج الأسطورة ٧',
       subtitle: 'Crisp Bergamot, Lavender & Refined Sandalwood',
-      description: 'An energetic, charismatic Eau de Parfum blending zesty Calabrian bergamot with aromatic lavender and warm cedarwood.',
+      description: 'An energetic 50ml spray perfume blending bergamot with aromatic lavender and cedarwood.',
       story: 'Crafted for those who command the room with effortless confidence and timeless athletic poise.',
       category: 'perfume_50ml',
       olfactoryFamily: 'Woody Aromatic',
@@ -235,7 +235,7 @@ export const SIGNATURE_FRAGRANCES: SeedProductWithVariants[] = [
     product: {
       id: 'prod_hawas_al_bahr',
       slug: 'hawas-al-bahr-perfume-50ml',
-      name: 'Hawas 9 (Al-Bahr)',
+      name: 'Hawas 9',
       posterName: 'Hawas 9',
       arabicName: 'هوس البحر',
       subtitle: 'Plum, Aquatic Ambergris & Cinnamon Bark',
@@ -282,8 +282,8 @@ export const SIGNATURE_FRAGRANCES: SeedProductWithVariants[] = [
   {
     product: {
       id: 'prod_aventis_imperial',
-      slug: 'aventis-imperial-perfume-50ml',
-      name: 'CA 5 Imperial',
+      slug: 'ca-5-perfume-50ml',
+      name: 'CA 5',
       posterName: 'CA 5',
       arabicName: 'سي إيه ٥',
       subtitle: 'Royal Pineapple, Smoky Birch & Ambergris',
@@ -307,7 +307,7 @@ export const SIGNATURE_FRAGRANCES: SeedProductWithVariants[] = [
   {
     product: {
       id: 'prod_crown_sovereign_1m',
-      slug: 'crown-sovereign-1m-perfume-50ml',
+      slug: 'millionnaire-perfume-50ml',
       name: 'Millionnaire',
       posterName: 'Millionnaire',
       arabicName: 'تاج السيادة',
@@ -360,7 +360,7 @@ export const SIGNATURE_FRAGRANCES: SeedProductWithVariants[] = [
       posterName: 'Hawas 6',
       arabicName: 'هوس ٦',
       subtitle: 'Crisp Citrus, Marine Amber & Clean Woods',
-      description: 'Fresh, energetic 50ml Eau de Parfum crafted for all-day wear with crisp citrus and smooth ambergris.',
+      description: 'Fresh, energetic 50ml spray perfume with crisp citrus and smooth ambergris.',
       story: 'A modern signature balanced for warm Indian afternoons and evening gatherings.',
       category: 'perfume_50ml',
       olfactoryFamily: 'Aquatic Fresh',
@@ -384,7 +384,7 @@ export const SIGNATURE_FRAGRANCES: SeedProductWithVariants[] = [
       posterName: 'Vampire Blood',
       arabicName: 'دم مصاص الدماء',
       subtitle: 'Deep Crimson Berry, Spiced Rose & Dark Amber',
-      description: 'A bold, magnetic 50ml Eau de Parfum with rich red berries, velvety rose, and warm amber.',
+      description: 'A bold 50ml spray perfume with rich red berries, rose, and warm amber.',
       story: 'Crafted for unforgettable evening presence and statement gifting.',
       category: 'perfume_50ml',
       olfactoryFamily: 'Fruity Oriental',
@@ -547,7 +547,7 @@ export const SIGNATURE_FRAGRANCES: SeedProductWithVariants[] = [
   {
     product: {
       id: 'prod_gucci_guilty_attar',
-      slug: 'gucci-guilty-attar-10ml',
+      slug: 'guilty-attar-10ml',
       name: 'Guilty',
       posterName: 'Guilty',
       arabicName: 'جيلتي عطر',
@@ -570,7 +570,7 @@ export const SIGNATURE_FRAGRANCES: SeedProductWithVariants[] = [
   {
     product: {
       id: 'prod_keswa',
-      slug: 'keswa-attar-10ml',
+      slug: 'kiswah-attar-10ml',
       name: 'Kiswah',
       posterName: 'Kiswah',
       arabicName: 'كسوة الكعبة',
@@ -669,8 +669,8 @@ export const SIGNATURE_FRAGRANCES: SeedProductWithVariants[] = [
     product: {
       id: 'prod_combo_3_attar',
       slug: 'premium-attar-combo-3-attar-10ml',
-      name: 'Majlis-e-Crown 3-Attar Royal Gift Set',
-      posterName: 'Combo Offer (3 × 10ml)',
+      name: 'Arabic Combo',
+      posterName: 'Arabic Combo',
       arabicName: 'مجموعة التاج الثلاثية ٧٨٦',
       subtitle: 'Any 3 Pure 10ml Attars in Velvet Presentation Box',
       description: 'Our auspicious ₹786 bundle: select any 3 pure concentrated 10ml attars, presented in a gold-embossed velvet chest.',
@@ -687,7 +687,55 @@ export const SIGNATURE_FRAGRANCES: SeedProductWithVariants[] = [
       isBestSeller: true,
     },
     variants: [
-      { id: 'var_combo_786', title: '3 × 10ml Velvet Gift Set', format: '3 × 10ml Box', priceInPaise: 78600, compareAtPriceInPaise: 105000, availability: 'in_stock' },
+      { id: 'var_combo_786', title: '3 × 10ml Eligible Attar Set', format: '3 × 10ml Box', priceInPaise: 78600, availability: 'in_stock' },
+    ],
+  },
+  {
+    product: {
+      id: 'prod_saudi_combo',
+      slug: 'saudi-combo',
+      name: 'Saudi Combo',
+      posterName: 'Saudi Combo',
+      arabicName: 'مجموعة العطور المباركة',
+      subtitle: '3 × 5ml Attars: Rawdha, Hajre Aswad & Kiswah',
+      description: 'Three alcohol-free 5ml attars (Rawdha, Hajre Aswad, and Kiswah) grouped in one ₹550 combo.',
+      story: 'Designed for daily prayer wear and simple gifting.',
+      category: 'combo_offer',
+      olfactoryFamily: 'Sacred Trio',
+      origin: 'Crown Perfume & Attar, Ahmedabad',
+      longevityHours: 14,
+      sillage: 'Moderate',
+      notes: { top: ['Rawdha'], heart: ['Hajre Aswad'], base: ['Kiswah'] },
+      applicationRitual: 'Apply a small drop to pulse points or prayer attire.',
+      imageUrl: '/brand/islamic-attar-trio-550.jpg',
+      isFeatured: true,
+    },
+    variants: [
+      { id: 'var_saudi_combo_550', title: '3 × 5ml Attar Trio', format: '3 × 5ml Attar', priceInPaise: 55000, availability: 'in_stock' },
+    ],
+  },
+  {
+    product: {
+      id: 'prod_crown_mini_combo',
+      slug: 'crown-mini-combo',
+      name: 'Crown Mini',
+      posterName: 'Crown Mini',
+      arabicName: 'كراون ميني',
+      subtitle: 'Any 3 × 10ml Spray Perfumes',
+      description: 'Choose any 3 spray perfumes in 10ml travel bottles for ₹399. Confirm eligible picks on WhatsApp.',
+      story: 'Easy way to sample three Crown spray perfumes in pocket size.',
+      category: 'combo_offer',
+      olfactoryFamily: 'Discovery Trio',
+      origin: 'Crown Perfume & Attar, Ahmedabad',
+      longevityHours: 8,
+      sillage: 'Moderate',
+      notes: { top: ['Choice #1'], heart: ['Choice #2'], base: ['Choice #3'] },
+      applicationRitual: 'Spray on clothes or pulse points as needed.',
+      imageUrl: '/brand/crown-mini-399.jpg',
+      isFeatured: true,
+    },
+    variants: [
+      { id: 'var_crown_mini_399', title: '3 × 10ml Perfume Trio', format: '3 × 10ml Spray', priceInPaise: 39900, availability: 'in_stock' },
     ],
   },
 ];

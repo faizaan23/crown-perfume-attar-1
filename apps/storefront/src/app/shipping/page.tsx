@@ -2,10 +2,26 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { SHIPPING_POLICY_CONFIG, SELLER_DISCLOSURES } from '../../data/policies';
 
+const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://crownperfumeandattar.com';
+
 export const metadata: Metadata = {
   title: 'Shipping & Delivery Policy | Crown Perfume & Attar',
   description:
-    'Shipping charges, dispatch and delivery disclosures for Crown Perfume & Attar WhatsApp enquiries.',
+    'Shipping charges, dispatch and delivery disclosures for Crown Perfume & Attar WhatsApp enquiries in India.',
+  alternates: { canonical: `${baseUrl}/shipping` },
+  openGraph: {
+    title: 'Shipping & Delivery Policy | Crown Perfume & Attar',
+    description:
+      'Shipping charges, dispatch and delivery disclosures for Crown Perfume & Attar WhatsApp enquiries.',
+    url: `${baseUrl}/shipping`,
+    images: [{ url: '/brand/crown-logo-hd.jpg', alt: 'Crown Perfume & Attar' }],
+    type: 'website',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Shipping & Delivery Policy | Crown Perfume & Attar',
+    description: 'Shipping charges and delivery disclosures for Crown Perfume & Attar.',
+  },
 };
 
 export default function ShippingPolicyPage() {
@@ -77,7 +93,7 @@ export default function ShippingPolicyPage() {
       </section>
 
       <p className="mt-8 text-xs text-[var(--color-ivory)]/75">
-        {SELLER_DISCLOSURES.draftNotice}
+        {SELLER_DISCLOSURES.supportNotice}
       </p>
     </main>
   );

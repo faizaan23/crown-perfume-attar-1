@@ -2,10 +2,26 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { RETURNS_POLICY_CONFIG, SELLER_DISCLOSURES } from '../../data/policies';
 
+const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://crownperfumeandattar.com';
+
 export const metadata: Metadata = {
   title: 'Returns, Refunds & Damage Policy | Crown Perfume & Attar',
   description:
-    'Complaint checklist, damaged-bottle evidence workflow, and refund/replacement eligibility for Crown Perfume & Attar.',
+    'Complaint checklist, damaged-bottle evidence workflow, and refund or replacement eligibility for Crown Perfume & Attar.',
+  alternates: { canonical: `${baseUrl}/returns` },
+  openGraph: {
+    title: 'Returns, Refunds & Damage Policy | Crown Perfume & Attar',
+    description:
+      'Complaint checklist, damaged-bottle evidence workflow, and refund or replacement eligibility.',
+    url: `${baseUrl}/returns`,
+    images: [{ url: '/brand/crown-logo-hd.jpg', alt: 'Crown Perfume & Attar' }],
+    type: 'website',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Returns, Refunds & Damage Policy | Crown Perfume & Attar',
+    description: 'Complaint checklist and refund or replacement process for Crown Perfume & Attar.',
+  },
 };
 
 export default function ReturnsPolicyPage() {
@@ -85,7 +101,7 @@ export default function ReturnsPolicyPage() {
       </div>
 
       <p className="mt-8 text-xs text-[var(--color-ivory)]/75">
-        {SELLER_DISCLOSURES.draftNotice}
+        {SELLER_DISCLOSURES.supportNotice}
       </p>
     </main>
   );
