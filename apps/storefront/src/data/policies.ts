@@ -83,9 +83,9 @@ export const RETURNS_POLICY_CONFIG = {
 } as const;
 
 export const SELLER_DISCLOSURES = {
-  legalSellerName: 'Crown Perfume & Attar (Promoted by Saiyed Mohammed Faizan)',
+  legalSellerName: 'VAZIFDAR MOHAMMED FAIZAN FARUK (Crown Perfume&Attar)',
   businessAddress: 'Shahibaug, Ahmedabad, Gujarat, India',
-  customerCareEmail: 'Contact via WhatsApp or phone',
+  customerCareEmail: 'crownperfumeandattar@gmail.com',
   customerCarePhone: '+91 9825140115',
   whatsappUrl: 'https://wa.me/919825140115',
   grievanceOfficerName: 'Owner Desk — Crown Perfume & Attar',

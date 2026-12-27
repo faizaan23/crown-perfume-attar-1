@@ -101,7 +101,7 @@ fs.writeFileSync(path.join(OUT_DIR, 'ondc-readiness.csv'), [ondcHeader, ...ondcR
 
 const imHeader = 'sku,name,price_inr,indiamart_ready,blocked_reasons';
 const imRows = items.map((i) =>
-  [i.sku, i.name, i.priceInr, false, ['missing_gst_status', 'missing_business_email', 'missing_role_verification', i.blockedReason].filter(Boolean).join('|')]
+  [i.sku, i.name, i.priceInr, false, ['missing_role_verification', 'missing_moq', 'missing_packaging', 'missing_payment_terms', 'missing_delivery_time', 'missing_price_type', i.blockedReason].filter(Boolean).join('|')]
     .map(escCsv)
     .join(',')
 );
@@ -131,4 +131,6 @@ fs.writeFileSync(
   )
 );
 
-console.log(`FEEDS GENERATED: total=${items.length}, feedReady=${readyItems.length}, blocked=${items.length - readyItems.length}`);
+console.log(
+  `FEEDS GENERATED: total=${items.length}, googleMerchantReady=0, metaCatalogueReady=${readyItems.length}, whatsappManualReady=${readyItems.length}, ondcReady=0, indiamartReady=0, blocked=${items.length - readyItems.length}`
+);
