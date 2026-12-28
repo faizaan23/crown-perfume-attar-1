@@ -41,7 +41,7 @@ export const PRODUCT_REELS: ProductReel[] = [
     title: 'Crown Aventus (50ml EDP)',
     caption: 'Bold character, strong presence, and long-lasting performance for daily wear, office, or special evenings.',
     productHighlight: 'CA 5 (50ml)',
-    posterImage: '/products/aventis-imperial.jpg',
+    posterImage: '/products/ca-5-perfume.jpg',
     reelUrl: 'https://www.instagram.com/saiyedfaizan23/reel/DgR5G3HOOla/',
     waText: 'Hello Crown Perfume & Attar, I saw your Crown Aventus 50ml Reel and would like to enquire.',
   },

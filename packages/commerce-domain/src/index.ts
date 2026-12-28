@@ -296,7 +296,7 @@ export const SIGNATURE_FRAGRANCES: SeedProductWithVariants[] = [
       sillage: 'Commanding',
       notes: { top: ['Pineapple', 'Bergamot', 'Blackcurrant', 'Apple'], heart: ['Birch', 'Patchouli', 'Moroccan Jasmine'], base: ['Musk', 'Oakmoss', 'Ambergris', 'Vanilla'] },
       applicationRitual: 'Spray on pulse points and lapels for formal occasions.',
-      imageUrl: '/products/aventis-imperial.jpg',
+      imageUrl: '/products/ca-5-perfume.jpg',
       isFeatured: true,
       isBestSeller: true,
     },
@@ -321,7 +321,7 @@ export const SIGNATURE_FRAGRANCES: SeedProductWithVariants[] = [
       sillage: 'Strong Projection',
       notes: { top: ['Blood Mandarin', 'Grapefruit', 'Mint'], heart: ['Cinnamon', 'Spicy Notes', 'Rose'], base: ['Amber', 'Leather', 'Patchouli'] },
       applicationRitual: 'Apply sparingly to chest and wrists for evening festivities.',
-      imageUrl: '/products/crown-sovereign-1m.jpg',
+      imageUrl: '/products/millionnaire-perfume.jpg',
     },
     variants: [
       { id: 'var_1m_50ml', title: '50ml Extrait Spray', format: '50ml Spray', priceInPaise: 55000, availability: 'in_stock' },
@@ -561,7 +561,7 @@ export const SIGNATURE_FRAGRANCES: SeedProductWithVariants[] = [
       sillage: 'Strong Modern',
       notes: { top: ['Lavender', 'Amalfi Lemon'], heart: ['African Orange Flower'], base: ['Patchouli', 'Virginia Cedar'] },
       applicationRitual: 'Roll onto pulse points for all-day modern poise.',
-      imageUrl: '/products/gucci-guilty.jpg',
+      imageUrl: '/products/guilty-attar.jpg',
     },
     variants: [
       { id: 'var_gucci_guilty_10ml', title: '10ml Pure Attar Roll-On', format: '10ml Attar', priceInPaise: 30000, availability: 'in_stock' },
