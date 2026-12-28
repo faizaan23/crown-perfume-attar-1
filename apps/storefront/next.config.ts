@@ -12,6 +12,9 @@ const nextConfig: NextConfig = {
       { source: '/products/aventis-imperial-perfume-50ml', destination: '/products/ca-5-perfume-50ml', permanent: true },
       { source: '/products/crown-sovereign-1m-perfume-50ml', destination: '/products/millionnaire-perfume-50ml', permanent: true },
       { source: '/products/keswa-attar-10ml', destination: '/products/kiswah-attar-10ml', permanent: true },
+      { source: '/products/gucci-guilty.jpg', destination: '/products/guilty-attar.jpg', permanent: true },
+      { source: '/products/aventis-imperial.jpg', destination: '/products/ca-5-perfume.jpg', permanent: true },
+      { source: '/products/crown-sovereign-1m.jpg', destination: '/products/millionnaire-perfume.jpg', permanent: true },
     ];
   },
   async headers() {
