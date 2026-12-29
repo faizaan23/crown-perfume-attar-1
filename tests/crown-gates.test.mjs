@@ -13,13 +13,16 @@ test('shipping slabs Zone A and Zone E math', () => {
   assert.equal(calc(199, 90, 501), 289);
 });
 
-test('redirect map covers all 4 legacy slugs permanently', () => {
+test('redirect map covers all legacy slugs permanently', () => {
   const cfg = read('apps/storefront/next.config.ts');
   for (const s of [
     'gucci-guilty-attar-10ml',
     'aventis-imperial-perfume-50ml',
     'crown-sovereign-1m-perfume-50ml',
     'keswa-attar-10ml',
+    'figuier-botanique-perfume-50ml',
+    'mukhalat-attar-12ml',
+    'rawdah-attar-12ml',
   ]) {
     assert.ok(cfg.includes(s), `missing redirect for ${s}`);
   }
@@ -33,21 +36,18 @@ test('llms-full route covers 27 SKUs, Zones A-E, and min 99', () => {
   assert.ok(lf.includes('Minimum ₹99'));
 });
 
-test('blocked SKUs and split readiness summary', () => {
+test('blocked SKUs cleared after owner confirmation', () => {
   const summary = JSON.parse(read('exports/readiness-summary.json'));
   assert.equal(summary.totalSkus, 27);
   assert.equal(summary.channelReadyCounts.googleMerchantReady, 0);
-  const blocked = summary.blockedSkus.map((b) => b.sku);
-  assert.ok(blocked.includes('prod_mukhalat'));
-  assert.ok(blocked.includes('prod_rawdah'));
-  assert.ok(blocked.includes('prod_figuier_botanique'));
+  assert.equal(summary.channelReadyCounts.metaCatalogueReady, 27);
+  assert.equal(summary.channelReadyCounts.whatsappManualReady, 27);
+  assert.equal(summary.blockedSkus.length, 0);
 });
 
-test('google merchant feed excludes blocked SKUs', () => {
+test('google merchant feed excludes SRK trademark name', () => {
   const gmc = read('exports/google-merchant-feed.tsv');
-  assert.ok(!gmc.includes('prod_mukhalat'));
-  assert.ok(!gmc.includes('prod_rawdah'));
-  assert.ok(!gmc.includes('prod_figuier_botanique'));
+  assert.ok(!gmc.includes('SRK'));
 });
 
 test('sitemap includes all required indexable routes', () => {

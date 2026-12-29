@@ -14,15 +14,15 @@ export const CLAIMS: ClaimRecord[] = [
   },
   {
     id: 'srk_name_risk',
-    statement: 'SRK product name trademark check',
-    status: 'owner-approval-required',
-    note: 'Keep slug figuier-botanique-perfume-50ml; avoid SRK in schema/feed titles until written owner approval.',
+    statement: 'Renamed to Royal Crown (owner-approved display name)',
+    status: 'verified',
+    note: 'Owner renamed SRK to Royal Crown. Legal trademark clearance is not claimed.',
   },
   {
     id: 'mukhalat_rawdha_size',
-    statement: 'Mukhalat and Rawdha net quantity (10ml vs 12ml)',
-    status: 'owner-approval-required',
-    note: 'Label-photo confirmation required before feedReady=true.',
+    statement: 'Mukhalat and Rawdha confirmed at 10ml (owner confirmed 2026-12-29)',
+    status: 'verified',
+    note: 'Owner confirmed both Mukhalat and Rawdha are 10ml.',
   },
   {
     id: 'return_window_7_days',

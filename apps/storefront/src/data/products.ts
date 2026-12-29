@@ -14,8 +14,8 @@ export const LEGACY_SLUGS_BY_ID: Record<string, string[]> = {
   prod_keswa: ['keswa-attar-10ml'],
 };
 
-const SIZE_BLOCKED_IDS = new Set(['prod_mukhalat', 'prod_rawdah']);
-const NAME_RISK_IDS = new Set(['prod_figuier_botanique']);
+const SIZE_BLOCKED_IDS = new Set<string>([]);
+const NAME_RISK_IDS = new Set<string>([]);
 
 export const PRODUCT_REGISTRY = SIGNATURE_FRAGRANCES.map((item) => {
   const { product, variants } = item;

@@ -91,7 +91,7 @@ export function AllFiveKnowledgeSection() {
                   <td className="px-4 py-3 font-semibold text-white">50ml Spray Perfumes</td>
                   <td className="px-4 py-3 text-[#D4AF37] font-semibold">₹500 – ₹800</td>
                   <td className="px-4 py-3">50ml Spray Perfume</td>
-                  <td className="px-4 py-3">Legend 7, Floral, Hawas 9, SRK, Crown Imperial</td>
+                  <td className="px-4 py-3">Legend 7, Floral, Hawas 9, Royal Crown, Crown Imperial</td>
                 </tr>
                 <tr>
                   <td className="px-4 py-3 font-semibold text-white">Concentrated Attars</td>

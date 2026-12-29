@@ -15,6 +15,10 @@ const nextConfig: NextConfig = {
       { source: '/products/gucci-guilty.jpg', destination: '/products/guilty-attar.jpg', permanent: true },
       { source: '/products/aventis-imperial.jpg', destination: '/products/ca-5-perfume.jpg', permanent: true },
       { source: '/products/crown-sovereign-1m.jpg', destination: '/products/millionnaire-perfume.jpg', permanent: true },
+      { source: '/products/figuier-botanique-perfume-50ml', destination: '/products/royal-crown-perfume-50ml', permanent: true },
+      { source: '/products/figuier-botanique.jpg', destination: '/products/royal-crown-perfume.jpg', permanent: true },
+      { source: '/products/mukhalat-attar-12ml', destination: '/products/mukhalat-attar-10ml', permanent: true },
+      { source: '/products/rawdah-attar-12ml', destination: '/products/rawdah-attar-10ml', permanent: true },
     ];
   },
   async headers() {

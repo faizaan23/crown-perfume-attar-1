@@ -3,34 +3,12 @@
   "totalSkus": 27,
   "channelReadyCounts": {
     "googleMerchantReady": 0,
-    "metaCatalogueReady": 24,
-    "whatsappManualReady": 24,
+    "metaCatalogueReady": 27,
+    "whatsappManualReady": 27,
     "ondcReady": 0,
     "indiamartReady": 0
   },
-  "blockedSkus": [
-    {
-      "sku": "prod_figuier_botanique",
-      "name": "SRK",
-      "blockedReasons": [
-        "owner-approval-required-trademark"
-      ]
-    },
-    {
-      "sku": "prod_mukhalat",
-      "name": "Mukhalat",
-      "blockedReasons": [
-        "blocked-size-confirmation"
-      ]
-    },
-    {
-      "sku": "prod_rawdah",
-      "name": "Rawdha",
-      "blockedReasons": [
-        "blocked-size-confirmation"
-      ]
-    }
-  ],
+  "blockedSkus": [],
   "shippingMinimumInr": 99,
   "isFlatRate": false,
   "codEnabled": false

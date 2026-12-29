@@ -55,7 +55,7 @@ export const metadata: Metadata = {
     'Vampire Blood',
     'Millionnaire',
     'Legend 7',
-    'SRK',
+    'Royal Crown',
     'CA 5',
     'Mukhalat',
     'Rawdha',

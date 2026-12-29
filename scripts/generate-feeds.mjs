@@ -10,8 +10,8 @@ const src = fs.readFileSync(path.resolve('packages/commerce-domain/src/index.ts'
 const re =
   /id:\s*'([^']+)'[\s\S]*?slug:\s*'([^']+)'[\s\S]*?name:\s*'([^']+)'[\s\S]*?posterName:\s*'([^']+)'[\s\S]*?subtitle:\s*'([^']*)'[\s\S]*?category:\s*'([^']+)'[\s\S]*?imageUrl:\s*'([^']+)'[\s\S]*?format:\s*'([^']+)',\s*priceInPaise:\s*(\d+)/g;
 
-const SIZE_BLOCKED = new Set(['prod_mukhalat', 'prod_rawdah']);
-const NAME_RISK = new Set(['prod_figuier_botanique']);
+const SIZE_BLOCKED = new Set([]);
+const NAME_RISK = new Set([]);
 
 const items = [];
 let m;

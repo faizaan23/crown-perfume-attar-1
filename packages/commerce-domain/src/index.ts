@@ -259,9 +259,9 @@ export const SIGNATURE_FRAGRANCES: SeedProductWithVariants[] = [
   {
     product: {
       id: 'prod_figuier_botanique',
-      slug: 'figuier-botanique-perfume-50ml',
-      name: 'SRK',
-      posterName: 'SRK',
+      slug: 'royal-crown-perfume-50ml',
+      name: 'Royal Crown',
+      posterName: 'Royal Crown',
       arabicName: 'فيغييه بوتانيك',
       subtitle: 'Green Fig Leaf, White Cedar & Creamy Coconut',
       description: 'An artistic botanical green scent capturing crushed fig leaves, warm tree bark, and subtle milky sap.',
@@ -273,7 +273,7 @@ export const SIGNATURE_FRAGRANCES: SeedProductWithVariants[] = [
       sillage: 'Refined Moderate',
       notes: { top: ['Fig Leaf', 'Green Fig'], heart: ['Coconut Milk', 'Green Notes'], base: ['White Cedar', 'Fig Tree Wood'] },
       applicationRitual: 'Mist on inner elbows and neck for a serene botanical aura.',
-      imageUrl: '/products/figuier-botanique.jpg',
+      imageUrl: '/products/royal-crown-perfume.jpg',
     },
     variants: [
       { id: 'var_figuier_50ml', title: '50ml Extrait Spray', format: '50ml Spray', priceInPaise: 65000, availability: 'in_stock' },
@@ -618,7 +618,7 @@ export const SIGNATURE_FRAGRANCES: SeedProductWithVariants[] = [
   {
     product: {
       id: 'prod_mukhalat',
-      slug: 'mukhalat-attar-12ml',
+      slug: 'mukhalat-attar-10ml',
       name: 'Mukhalat Royal Blend',
       posterName: 'Mukhalat',
       arabicName: 'مخلط ملكي',
@@ -636,13 +636,13 @@ export const SIGNATURE_FRAGRANCES: SeedProductWithVariants[] = [
       isFeatured: true,
     },
     variants: [
-      { id: 'var_mukhalat_12ml', title: '12ml Pure Attar Roll-On', format: '12ml Attar', priceInPaise: 40000, availability: 'in_stock' },
+      { id: 'var_mukhalat_12ml', title: '10ml Pure Attar Roll-On', format: '10ml Attar', priceInPaise: 40000, availability: 'in_stock' },
     ],
   },
   {
     product: {
       id: 'prod_rawdah',
-      slug: 'rawdah-attar-12ml',
+      slug: 'rawdah-attar-10ml',
       name: 'Rawdha',
       posterName: 'Rawdha',
       arabicName: 'عطر الروضة',
