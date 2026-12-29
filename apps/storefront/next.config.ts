@@ -43,6 +43,12 @@ const nextConfig: NextConfig = {
         ],
       },
       {
+        source: '/((?!admin|api|orders|_next|products|brand|favicon\\.ico|robots\\.txt|sitemap\\.xml|llms\\.txt|llms-full\\.txt).*)',
+        headers: [
+          { key: 'Cache-Control', value: 'public, max-age=0, s-maxage=3600, stale-while-revalidate=86400' },
+        ],
+      },
+      {
         source: '/(products|brand)/:path*',
         headers: [
           { key: 'Cache-Control', value: 'public, max-age=2592000, stale-while-revalidate=86400' },
