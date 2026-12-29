@@ -5,6 +5,8 @@ import { SHIPPING } from '../../../data/shipping';
 import { BUSINESS } from '../../../data/business';
 import { ProductDetailClient } from './product-detail-client';
 
+export const revalidate = 3600;
+
 export function generateStaticParams() {
   return SIGNATURE_FRAGRANCES.map((item) => ({
     slug: item.product.slug,
