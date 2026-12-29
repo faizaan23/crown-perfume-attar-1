@@ -85,3 +85,10 @@ test('renamed trademark-risk products use new names in feeds', () => {
     assert.ok(!meta.includes(bad), `found banned ${bad} in meta-catalogue.csv`);
   }
 });
+
+test('IndexNow key file exists and matches submit script', () => {
+  const key = read('apps/storefront/public/c7a91e4f8b2d6053a1e9c4b7f0d28561.txt').trim();
+  assert.equal(key, 'c7a91e4f8b2d6053a1e9c4b7f0d28561');
+  const script = read('scripts/submit-indexnow.mjs');
+  assert.ok(script.includes(key));
+});
