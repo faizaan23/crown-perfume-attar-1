@@ -4,6 +4,8 @@ import { SIGNATURE_FRAGRANCES, formatINR } from '@crown/commerce-domain';
 
 const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://crownperfumeandattar.com';
 
+export const revalidate = 3600;
+
 export const metadata: Metadata = {
   title: 'Alcohol-Free Attars | Crown Perfume & Attar',
   description: 'Browse all alcohol-free attar oils (₹300–₹550) from Crown Perfume & Attar, Ahmedabad. Enquire on WhatsApp (9825140115).',

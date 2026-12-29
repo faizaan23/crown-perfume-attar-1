@@ -4,6 +4,8 @@ import { SIGNATURE_FRAGRANCES, formatINR } from '@crown/commerce-domain';
 
 const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://crownperfumeandattar.com';
 
+export const revalidate = 3600;
+
 export const metadata: Metadata = {
   title: 'Combo Offers (₹399, ₹550, ₹786) | Crown Perfume & Attar',
   description: 'Explore Crown Mini (₹399), Saudi Combo (₹550), and Arabic Combo (₹786) from Crown Perfume & Attar, Ahmedabad.',

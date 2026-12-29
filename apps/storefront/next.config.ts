@@ -49,7 +49,7 @@ const nextConfig: NextConfig = {
         ],
       },
       {
-        source: '/(products|brand)/:path*',
+        source: '/(products|brand)/:path*\\.(jpg|jpeg|png|webp|avif|svg|ico)',
         headers: [
           { key: 'Cache-Control', value: 'public, max-age=2592000, stale-while-revalidate=86400' },
         ],
