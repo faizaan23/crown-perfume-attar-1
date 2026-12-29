@@ -115,8 +115,8 @@ export const SIGNATURE_FRAGRANCES: SeedProductWithVariants[] = [
     product: {
       id: 'prod_flora_royale',
       slug: 'flora-royale-perfume-50ml',
-      name: 'Floral',
-      posterName: 'Floral',
+      name: 'Floral Royale',
+      posterName: 'Floral Royale',
       arabicName: 'فلورا رويال',
       subtitle: 'Luminous Osmanthus, Peony & Velvet Patchouli',
       description: 'A radiant floral bouquet bursting with citrus-kissed peony, delicate osmanthus blossom, and soft sandalwood.',
@@ -185,9 +185,9 @@ export const SIGNATURE_FRAGRANCES: SeedProductWithVariants[] = [
   {
     product: {
       id: 'prod_rave_noir',
-      slug: 'rave-noir-perfume-50ml',
-      name: 'Rave Now',
-      posterName: 'Rave Now',
+      slug: 'noir-rush-perfume-50ml',
+      name: 'Noir Rush',
+      posterName: 'Noir Rush',
       arabicName: 'ريف نوار',
       subtitle: 'Smoked Pineapple, Birch Wood & Black Amber',
       description: 'A vibrant, modern crowd-pleaser opening with charred pineapple and bergamot over dry smoky woods.',
@@ -199,7 +199,7 @@ export const SIGNATURE_FRAGRANCES: SeedProductWithVariants[] = [
       sillage: 'Strong Projection',
       notes: { top: ['Pineapple', 'Blackcurrant', 'Bergamot'], heart: ['Birch', 'Patchouli', 'Jasmine'], base: ['Oakmoss', 'Ambergris', 'Vanilla'] },
       applicationRitual: 'Apply to warm pulse points before stepping out.',
-      imageUrl: '/products/rave-noir.jpg',
+      imageUrl: '/products/noir-rush.jpg',
       isBestSeller: true,
     },
     variants: [
@@ -234,9 +234,9 @@ export const SIGNATURE_FRAGRANCES: SeedProductWithVariants[] = [
   {
     product: {
       id: 'prod_hawas_al_bahr',
-      slug: 'hawas-al-bahr-perfume-50ml',
-      name: 'Hawas 9',
-      posterName: 'Hawas 9',
+      slug: 'al-bahr-9-perfume-50ml',
+      name: 'Al Bahr 9',
+      posterName: 'Al Bahr 9',
       arabicName: 'هوس البحر',
       subtitle: 'Plum, Aquatic Ambergris & Cinnamon Bark',
       description: 'An iconic aquatic-spicy powerhouse blending juicy plum and Italian bergamot with warm grey amber.',
@@ -248,7 +248,7 @@ export const SIGNATURE_FRAGRANCES: SeedProductWithVariants[] = [
       sillage: 'Beast Mode',
       notes: { top: ['Apple', 'Bergamot', 'Lemon', 'Cinnamon'], heart: ['Plum', 'Orange Blossom', 'Cardamom'], base: ['Ambergris', 'Musk', 'Driftwood'] },
       applicationRitual: '2-3 sprays are enough for all-day high-humidity performance.',
-      imageUrl: '/products/hawas-al-bahr.jpg',
+      imageUrl: '/products/al-bahr-9.jpg',
       isFeatured: true,
       isBestSeller: true,
     },
@@ -259,9 +259,9 @@ export const SIGNATURE_FRAGRANCES: SeedProductWithVariants[] = [
   {
     product: {
       id: 'prod_figuier_botanique',
-      slug: 'figuier-botanique-perfume-50ml',
-      name: 'SRK',
-      posterName: 'SRK',
+      slug: 'royal-crown-perfume-50ml',
+      name: 'Royal Crown',
+      posterName: 'Royal Crown',
       arabicName: 'فيغييه بوتانيك',
       subtitle: 'Green Fig Leaf, White Cedar & Creamy Coconut',
       description: 'An artistic botanical green scent capturing crushed fig leaves, warm tree bark, and subtle milky sap.',
@@ -273,7 +273,7 @@ export const SIGNATURE_FRAGRANCES: SeedProductWithVariants[] = [
       sillage: 'Refined Moderate',
       notes: { top: ['Fig Leaf', 'Green Fig'], heart: ['Coconut Milk', 'Green Notes'], base: ['White Cedar', 'Fig Tree Wood'] },
       applicationRitual: 'Mist on inner elbows and neck for a serene botanical aura.',
-      imageUrl: '/products/figuier-botanique.jpg',
+      imageUrl: '/products/royal-crown-perfume.jpg',
     },
     variants: [
       { id: 'var_figuier_50ml', title: '50ml Extrait Spray', format: '50ml Spray', priceInPaise: 65000, availability: 'in_stock' },
@@ -355,9 +355,9 @@ export const SIGNATURE_FRAGRANCES: SeedProductWithVariants[] = [
   {
     product: {
       id: 'prod_hawas_6',
-      slug: 'hawas-6-perfume-50ml',
-      name: 'Hawas 6',
-      posterName: 'Hawas 6',
+      slug: 'al-bahr-6-perfume-50ml',
+      name: 'Al Bahr 6',
+      posterName: 'Al Bahr 6',
       arabicName: 'هوس ٦',
       subtitle: 'Crisp Citrus, Marine Amber & Clean Woods',
       description: 'Fresh, energetic 50ml spray perfume with crisp citrus and smooth ambergris.',
@@ -369,7 +369,7 @@ export const SIGNATURE_FRAGRANCES: SeedProductWithVariants[] = [
       sillage: 'Strong Projection',
       notes: { top: ['Bergamot', 'Citrus'], heart: ['Marine Accord', 'Cardamom'], base: ['Ambergris', 'Musk'] },
       applicationRitual: '2-3 sprays on pulse points.',
-      imageUrl: '/products/hawas-6.jpg',
+      imageUrl: '/products/al-bahr-6.jpg',
       isFeatured: true,
     },
     variants: [
@@ -379,9 +379,9 @@ export const SIGNATURE_FRAGRANCES: SeedProductWithVariants[] = [
   {
     product: {
       id: 'prod_vampire_blood',
-      slug: 'vampire-blood-perfume-50ml',
-      name: 'Vampire Blood',
-      posterName: 'Vampire Blood',
+      slug: 'crimson-night-perfume-50ml',
+      name: 'Crimson Night',
+      posterName: 'Crimson Night',
       arabicName: 'دم مصاص الدماء',
       subtitle: 'Deep Crimson Berry, Spiced Rose & Dark Amber',
       description: 'A bold 50ml spray perfume with rich red berries, rose, and warm amber.',
@@ -393,7 +393,7 @@ export const SIGNATURE_FRAGRANCES: SeedProductWithVariants[] = [
       sillage: 'Commanding',
       notes: { top: ['Blood Orange', 'Red Berry'], heart: ['Damascene Rose', 'Saffron'], base: ['Dark Amber', 'Musk'] },
       applicationRitual: 'Apply 2 sprays on wrists and collar.',
-      imageUrl: '/products/vampire-blood.jpg',
+      imageUrl: '/products/crimson-night.jpg',
       isFeatured: true,
     },
     variants: [
@@ -595,9 +595,9 @@ export const SIGNATURE_FRAGRANCES: SeedProductWithVariants[] = [
   {
     product: {
       id: 'prod_chishtya_bland',
-      slug: 'chishtya-bland-attar-10ml',
-      name: 'Chishtya Bland',
-      posterName: 'Chishtya Bland',
+      slug: 'chishtya-blend-attar-10ml',
+      name: 'Chishtya Blend',
+      posterName: 'Chishtya Blend',
       arabicName: 'چشتیہ بلینڈ',
       subtitle: 'Ajmer Rose, Pure Sandalwood & Spiritual Musk',
       description: 'A traditional Sufi-inspired blend of cooling rosewater, Mysore sandalwood, and serene white musk.',
@@ -609,7 +609,7 @@ export const SIGNATURE_FRAGRANCES: SeedProductWithVariants[] = [
       sillage: 'Serene & Warm',
       notes: { top: ['Desi Rose', 'Saffron'], heart: ['Sandalwood', 'Kewda'], base: ['White Musk', 'Amber'] },
       applicationRitual: 'Dab on wrists and collar before spiritual gatherings.',
-      imageUrl: '/products/chishtya-bland.jpg',
+      imageUrl: '/products/chishtya-blend.jpg',
     },
     variants: [
       { id: 'var_chishtya_10ml', title: '10ml Pure Attar Roll-On', format: '10ml Attar', priceInPaise: 55000, availability: 'in_stock' },
@@ -618,7 +618,7 @@ export const SIGNATURE_FRAGRANCES: SeedProductWithVariants[] = [
   {
     product: {
       id: 'prod_mukhalat',
-      slug: 'mukhalat-attar-12ml',
+      slug: 'mukhalat-attar-10ml',
       name: 'Mukhalat Royal Blend',
       posterName: 'Mukhalat',
       arabicName: 'مخلط ملكي',
@@ -636,13 +636,13 @@ export const SIGNATURE_FRAGRANCES: SeedProductWithVariants[] = [
       isFeatured: true,
     },
     variants: [
-      { id: 'var_mukhalat_12ml', title: '12ml Pure Attar Roll-On', format: '12ml Attar', priceInPaise: 40000, availability: 'in_stock' },
+      { id: 'var_mukhalat_12ml', title: '10ml Pure Attar Roll-On', format: '10ml Attar', priceInPaise: 40000, availability: 'in_stock' },
     ],
   },
   {
     product: {
       id: 'prod_rawdah',
-      slug: 'rawdah-attar-12ml',
+      slug: 'rawdah-attar-10ml',
       name: 'Rawdha',
       posterName: 'Rawdha',
       arabicName: 'عطر الروضة',

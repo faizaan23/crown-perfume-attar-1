@@ -23,6 +23,7 @@ const FAQS = [
   { q: 'What if a bottle arrives damaged or wrong?', a: 'Share photos (unboxing video preferred, not mandatory) on WhatsApp within 48 hours of delivery. The owner reviews each claim for replacement or refund.' },
   { q: 'What is the difference between attar and spray perfume?', a: 'Attars are concentrated alcohol-free oils applied to skin or pulse points. Spray perfumes are 50ml mist sprays.' },
   { q: 'How should I store attars and perfumes?', a: 'Keep bottles tightly capped in a cool, dry place away from direct sunlight.' },
+  { q: 'Is fancy bottle available?', a: 'Yes, fancy bottle option is ₹50 extra on eligible attar and perfume orders. Confirm on WhatsApp before dispatch.' },
 ];
 
 export default function FaqPage() {

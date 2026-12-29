@@ -7,7 +7,7 @@ const ENTITY_SENTENCE =
 const FAQS = [
   {
     q: 'What is the price of perfumes and attars at Crown Perfume & Attar?',
-    a: 'Crown Perfume & Attar 50ml spray perfumes range from ₹500 to ₹800, including Legend 7 (₹500), CA 5 (₹550), Ultimate (₹650), Hawas 9 (₹700), and Crown Imperial (₹786). Pure alcohol-free attars range from ₹300 to ₹550. Enquire on WhatsApp (9825140115) to confirm availability.',
+    a: 'Crown Perfume & Attar 50ml spray perfumes range from ₹500 to ₹800, including Legend 7 (₹500), CA 5 (₹550), Ultimate (₹650), Al Bahr 9 (₹700), and Crown Imperial (₹786). Pure alcohol-free attars range from ₹300 to ₹550. Enquire on WhatsApp (9825140115) to confirm availability.',
   },
   {
     q: 'What is included in the ₹786 Arabic Combo Offer?',
@@ -15,7 +15,7 @@ const FAQS = [
   },
   {
     q: 'Are Crown attars alcohol-free?',
-    a: 'Yes. Crown attar oils—including Hajre Aswad, Kiswah, Rawdha, Chishtya Bland, and Mukhalat—are alcohol-free.',
+    a: 'Yes. Crown attar oils—including Hajre Aswad, Kiswah, Rawdha, Chishtya Blend, and Mukhalat—are alcohol-free.',
   },
   {
     q: 'How do I place an order with Crown Perfume & Attar?',
@@ -91,7 +91,7 @@ export function AllFiveKnowledgeSection() {
                   <td className="px-4 py-3 font-semibold text-white">50ml Spray Perfumes</td>
                   <td className="px-4 py-3 text-[#D4AF37] font-semibold">₹500 – ₹800</td>
                   <td className="px-4 py-3">50ml Spray Perfume</td>
-                  <td className="px-4 py-3">Legend 7, Floral, Hawas 9, SRK, Crown Imperial</td>
+                  <td className="px-4 py-3">Legend 7, Floral Royale, Al Bahr 9, Royal Crown, Crown Imperial</td>
                 </tr>
                 <tr>
                   <td className="px-4 py-3 font-semibold text-white">Concentrated Attars</td>

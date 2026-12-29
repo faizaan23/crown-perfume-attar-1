@@ -131,12 +131,12 @@ export function buildLedgerReply(
     };
   }
 
-  if (q.includes('perfume') || q.includes('spray') || q.includes('hawas') || q.includes('fresh') || q.includes('summer') || q.includes('legend')) {
+  if (q.includes('perfume') || q.includes('spray') || q.includes('al bahr') || q.includes('fresh') || q.includes('summer') || q.includes('legend')) {
     const list = KNOWLEDGE_LEDGER.perfumes.slice(0, 6).map((p) => `${p.name} (${p.price})`).join(', ');
     return {
       specialist: 'Perfume Specialist',
       text: `We have ${KNOWLEDGE_LEDGER.counts.perfumes} spray perfumes (50ml, ₹500–₹800), including: ${list}. Fancy bottle is ₹50 extra.`,
-      recommendationSlug: 'hawas-al-bahr-perfume-50ml',
+      recommendationSlug: 'al-bahr-9-perfume-50ml',
     };
   }
 

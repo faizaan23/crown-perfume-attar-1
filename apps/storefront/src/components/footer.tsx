@@ -171,8 +171,8 @@ export function Footer() {
                 </Link>
               </li>
               <li>
-                <Link href="/products/hawas-al-bahr-perfume-50ml" className="hover:text-[var(--color-gold)] transition-colors">
-                  Hawas Al-Bahr (₹700)
+                <Link href="/products/al-bahr-9-perfume-50ml" className="hover:text-[var(--color-gold)] transition-colors">
+                  Al Bahr 9 (₹700)
                 </Link>
               </li>
               <li>
@@ -196,8 +196,8 @@ export function Footer() {
                 </Link>
               </li>
               <li>
-                <Link href="/products/chishtya-bland-attar-10ml" className="hover:text-[var(--color-gold)] transition-colors">
-                  Chishtiya Darbar Blend (₹550)
+                <Link href="/products/chishtya-blend-attar-10ml" className="hover:text-[var(--color-gold)] transition-colors">
+                  Chishtya Blend (₹550)
                 </Link>
               </li>
               <li>

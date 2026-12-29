@@ -12,6 +12,11 @@ const oldSlugs = [
   'aventis-imperial-perfume-50ml',
   'crown-sovereign-1m-perfume-50ml',
   'keswa-attar-10ml',
+  'rave-noir-perfume-50ml',
+  'hawas-al-bahr-perfume-50ml',
+  'hawas-6-perfume-50ml',
+  'vampire-blood-perfume-50ml',
+  'chishtya-bland-attar-10ml',
 ];
 const footer = read('apps/storefront/src/components/footer.tsx');
 const sitemap = read('apps/storefront/src/app/sitemap.ts');
@@ -44,7 +49,13 @@ const publicFiles = [
   'apps/storefront/src/app/api/aeo/route.ts',
   'apps/storefront/src/app/layout.tsx',
 ];
-const banned = [/flat\s*₹?\s*99/i, /\bDRAFT\b/, /pending owner input/i, /\bTODO\b/];
+const banned = [
+  /flat\s*₹?\s*99/i, /\bDRAFT\b/, /pending owner input/i, /\bTODO\b/,
+  /\bRave Now\b/i, /\bHawas\b/i, /\bVampire Blood\b/i, /\bChishtya Bland\b/i,
+  /\bRasasi\b/i, /\bGucci\b/i, /\bCR7\b/i, /\bUltra Male\b/i,
+  /\bCreed\b/i, /\bAvanters\b/i, /\bDiptyiq\b/i, /\bSRK\b/i, /\b1 Million\b/i,
+];
+publicFiles.push('apps/storefront/src/app/llms-full.txt/route.ts', 'exports/meta-catalogue.csv', 'exports/whatsapp-manual-entry.csv');
 for (const f of publicFiles) {
   const txt = read(f);
   for (const re of banned) {
