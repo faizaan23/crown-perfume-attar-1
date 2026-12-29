@@ -58,8 +58,6 @@ export function GET() {
     '',
     '## Data Exclusions',
     '- No invented GTIN, GSTIN, MRP, cosmetic licence, full ingredient list, ratings, reviews, or stock counts.',
-    '- Mukhalat and Rawdha are flagged blocked-size-confirmation pending label-photo verification.',
-    '- SRK name is flagged owner-approval-required for trademark clearance.',
     '',
   ].join('\n');
 

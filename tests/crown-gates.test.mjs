@@ -23,6 +23,11 @@ test('redirect map covers all legacy slugs permanently', () => {
     'figuier-botanique-perfume-50ml',
     'mukhalat-attar-12ml',
     'rawdah-attar-12ml',
+    'rave-noir-perfume-50ml',
+    'hawas-al-bahr-perfume-50ml',
+    'hawas-6-perfume-50ml',
+    'vampire-blood-perfume-50ml',
+    'chishtya-bland-attar-10ml',
   ]) {
     assert.ok(cfg.includes(s), `missing redirect for ${s}`);
   }
@@ -61,4 +66,22 @@ test('product schema maps all 5 shipping zones', () => {
   const pp = read('apps/storefront/src/app/products/[slug]/page.tsx');
   assert.ok(pp.includes('OfferShippingDetails'));
   assert.ok(pp.includes('SHIPPING.zones.map'));
+});
+
+test('fancy bottle FAQ and WhatsApp note present', () => {
+  const faq = read('apps/storefront/src/app/faq/page.tsx');
+  assert.ok(faq.includes('Is fancy bottle available?'));
+  assert.ok(faq.includes('₹50 extra'));
+  const wa = read('exports/whatsapp-manual-entry.csv');
+  assert.ok(wa.includes('Fancy bottle available at ₹50 extra.'));
+});
+
+test('renamed trademark-risk products use new names in feeds', () => {
+  const meta = read('exports/meta-catalogue.csv');
+  for (const ok of ['Noir Rush', 'Al Bahr 9', 'Al Bahr 6', 'Crimson Night', 'Chishtya Blend', 'Floral Royale']) {
+    assert.ok(meta.includes(ok), `missing ${ok} in meta-catalogue.csv`);
+  }
+  for (const bad of ['Rave Now', 'Hawas', 'Vampire Blood', 'Chishtya Bland']) {
+    assert.ok(!meta.includes(bad), `found banned ${bad} in meta-catalogue.csv`);
+  }
 });

@@ -82,11 +82,13 @@ const metaRows = readyItems.map((i) =>
 fs.writeFileSync(path.join(OUT_DIR, 'meta-catalogue.csv'), [metaHeader, ...metaRows].join('\n'));
 
 // 3. WhatsApp Catalogue CSVs (split manual-entry vs blocked)
-const waHeader = 'sku,name,price_inr,format,category,link,image_link,whatsapp_manual_ready,blocked_reasons';
-const toWaRow = (i) =>
-  [i.sku, i.name, i.priceInr, i.format, i.category, `${BASE_URL}/products/${i.slug}`, `${BASE_URL}${i.imageUrl}`, i.feedReady, i.blockedReason ?? '']
+const waHeader = 'sku,name,price_inr,format,category,description,link,image_link,whatsapp_manual_ready,blocked_reasons';
+const toWaRow = (i) => {
+  const fancyNote = i.category !== 'combo_offer' ? ' Fancy bottle available at ₹50 extra.' : '';
+  return [i.sku, i.name, i.priceInr, i.format, i.category, `${i.subtitle}.${fancyNote}`, `${BASE_URL}/products/${i.slug}`, `${BASE_URL}${i.imageUrl}`, i.feedReady, i.blockedReason ?? '']
     .map(escCsv)
     .join(',');
+};
 fs.writeFileSync(path.join(OUT_DIR, 'whatsapp-manual-entry.csv'), [waHeader, ...items.filter((i) => i.feedReady).map(toWaRow)].join('\n'));
 fs.writeFileSync(path.join(OUT_DIR, 'whatsapp-blocked.csv'), [waHeader, ...items.filter((i) => !i.feedReady).map(toWaRow)].join('\n'));
 
