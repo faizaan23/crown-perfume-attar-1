@@ -79,6 +79,8 @@ export default function BestAttarUnder400Page() {
       </section>
       <div className="flex flex-wrap gap-3 text-sm">
         <Link href="/attars" className="rounded-full border border-[var(--color-gold)] px-5 py-2 font-bold text-[var(--color-gold)] hover:underline">All Attars</Link>
+        <Link href="/products/saudi-combo" className="rounded-full border border-[var(--color-gold)]/40 px-5 py-2 hover:underline">Saudi Combo (3×5ml, ₹550)</Link>
+        <Link href="/products/crown-mini-combo" className="rounded-full border border-[var(--color-gold)]/40 px-5 py-2 hover:underline">Crown Mini (3×10ml, ₹399)</Link>
         <Link href="/guides/crown-perfumes-attar-price-list" className="rounded-full border border-[var(--color-gold)]/40 px-5 py-2 hover:underline">Full Price List</Link>
         <a href={BUSINESS.whatsappUrl} className="rounded-full bg-[#25D366] px-5 py-2 font-bold text-[#041812]">Order on WhatsApp ({BUSINESS.phone})</a>
       </div>

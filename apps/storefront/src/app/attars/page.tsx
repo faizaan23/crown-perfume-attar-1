@@ -89,6 +89,10 @@ export default function AttarsPage() {
           </Link>
         ))}
       </div>
+      <div className="mt-8 flex flex-wrap gap-3 text-sm">
+        <Link href="/products/saudi-combo" className="rounded-full border border-[var(--color-gold)]/40 px-4 py-2 hover:underline">Saudi Combo (3×5ml, ₹550)</Link>
+        <Link href="/products/crown-mini-combo" className="rounded-full border border-[var(--color-gold)]/40 px-4 py-2 hover:underline">Crown Mini (3×10ml, ₹399)</Link>
+      </div>
     </main>
   );
 }
