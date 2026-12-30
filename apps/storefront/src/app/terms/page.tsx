@@ -25,8 +25,8 @@ export default function TermsPage() {
       </nav>
       <h1 className="font-serif text-3xl sm:text-4xl font-extrabold text-[var(--color-gold)]">Terms &amp; Conditions</h1>
       <p>Crown Perfume &amp; Attar ({BUSINESS.legalName}) operates as an online-only catalogue. All displayed prices are in Indian Rupees (INR).</p>
-      <p>Adding items to the Enquiry Bag does not constitute an order or stock reservation. Orders are accepted only after owner confirmation of availability, final price, shipping zone charge (minimum ₹{SHIPPING.minimumChargeInr}, not a flat rate), and payment on WhatsApp.</p>
-      <p>Cancellations may be requested on WhatsApp before dispatch. Damaged, leaking, wrong, or missing items are reviewed under our <Link href="/returns" className="underline text-[var(--color-gold)]">Returns &amp; Damage Policy</Link>.</p>
+      <p>Adding items to the Enquiry Bag does not constitute an order or stock reservation. Orders are accepted only after owner confirmation of availability, final price, shipping zone charge (minimum ₹{SHIPPING.minimumChargeInr}, not a flat rate), and UPI payment on WhatsApp. Delivery is within one week.</p>
+      <p>Returns and refunds are not offered. Damage cases only are considered with a mandatory unboxing/opening video submitted within 48 hours of delivery under our <Link href="/returns" className="underline text-[var(--color-gold)]">Returns &amp; Damage Policy</Link>. Fancy bottle option is ₹50 extra where applicable.</p>
       <p>These terms are governed by the laws of India.</p>
     </main>
   );

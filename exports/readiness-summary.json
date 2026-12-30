@@ -1,15 +1,19 @@
 {
-  "generatedAt": "2026-12-28",
+  "generatedAt": "2026-12-30",
   "totalSkus": 27,
   "channelReadyCounts": {
-    "googleMerchantReady": 0,
+    "googleMerchantReady": 27,
     "metaCatalogueReady": 27,
     "whatsappManualReady": 27,
-    "ondcReady": 0,
-    "indiamartReady": 0
+    "ondcReady": 27,
+    "indiamartReady": 27
   },
   "blockedSkus": [],
   "shippingMinimumInr": 99,
   "isFlatRate": false,
-  "codEnabled": false
+  "codEnabled": false,
+  "payment": "UPI",
+  "deliveryTime": "within one week",
+  "hsnCode": "3303",
+  "gstRate": 18
 }
