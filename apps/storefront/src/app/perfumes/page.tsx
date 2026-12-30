@@ -7,8 +7,8 @@ const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://crownperfumeandatta
 export const revalidate = 3600;
 
 export const metadata: Metadata = {
-  title: '50ml Spray Perfumes | Crown Perfume & Attar',
-  description: 'Browse all 50ml spray perfumes (₹500–₹800) from Crown Perfume & Attar, Ahmedabad. Enquire on WhatsApp (9825140115).',
+  title: 'Crown Perfumes 50ml from ₹500 | Spray Perfumes India',
+  description: 'Shop Crown Perfumes 50ml spray perfumes from ₹500 to ₹800 in India. UPI payment, delivery within one week. WhatsApp order +91 9825140115.',
   alternates: { canonical: `${baseUrl}/perfumes` },
   openGraph: {
     title: '50ml Spray Perfumes | Crown Perfume & Attar',

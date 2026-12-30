@@ -16,6 +16,7 @@ export const metadata: Metadata = {
 };
 
 const FAQS = [
+  { q: 'Is Crown Perfumes the same as Crown Perfume & Attar?', a: 'Yes. Crown Perfume & Attar (also searched as Crown Perfumes and Crown Attar) is our official online store in India. Manufacturer and packer: Crown Perfume.' },
   { q: 'How do I order?', a: 'Select products in your Enquiry Bag and send the summary on WhatsApp (+91-9825140115). Availability, shipping charge, and payment details are confirmed before acceptance.' },
   { q: 'What are the shipping charges?', a: `Shipping starts at ₹${SHIPPING.minimumChargeInr} minimum (not a flat rate). Rates vary by Zone A–E and the higher of packed or volumetric weight.` },
   { q: 'How long does dispatch take?', a: `Handling and dispatch take ${SHIPPING.handlingDaysMin}–${SHIPPING.handlingDaysMax} business days after confirmation.` },

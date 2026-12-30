@@ -21,9 +21,9 @@ const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://crownperfumeandatt
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: 'Original Attars & 50ml Perfumes | Crown Perfume & Attar',
+  title: 'Crown Perfumes & Attar | Attars from ₹300, Perfumes from ₹500',
   description:
-    'Quality-checked alcohol-free attars (₹300-₹550) & 50ml perfumes (₹500-₹800) from Crown Perfume & Attar, Ahmedabad. Enquire on WhatsApp: 9825140115.',
+    'Crown Perfume & Attar online store in India. Crown Attar 10ml from ₹300, Crown Perfumes 50ml from ₹500, UPI payment, delivery within one week, WhatsApp order +91 9825140115.',
   alternates: {
     canonical: '/',
   },
