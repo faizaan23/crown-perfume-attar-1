@@ -40,7 +40,7 @@ check(shipping.includes('freeShippingEnabled: false'), 'shipping.ts must disable
 // 4. Online-only & address disclosure flag
 const biz = read('apps/storefront/src/data/business.ts');
 check(biz.includes('shopVisitable: false'), 'business.ts must keep shopVisitable: false');
-check(biz.includes('publicDisclosureApproved: false'), 'business.ts must keep publicDisclosureApproved: false');
+check(biz.includes('publicDisclosureApproved: true'), 'business.ts must set publicDisclosureApproved: true');
 
 // 5. No banned terms in public policy/schema copy
 const publicFiles = [

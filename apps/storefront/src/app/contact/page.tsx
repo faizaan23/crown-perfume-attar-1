@@ -27,6 +27,7 @@ export default function ContactPage() {
         url: BUSINESS.siteUrl,
         telephone: BUSINESS.phone,
         email: BUSINESS.email,
+        paymentAccepted: 'UPI',
         logo: `${BUSINESS.siteUrl}${BUSINESS.logoPath}`,
         sameAs: [BUSINESS.instagramUrl, BUSINESS.whatsappUrl],
       },

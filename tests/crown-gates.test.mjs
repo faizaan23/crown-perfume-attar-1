@@ -41,12 +41,14 @@ test('llms-full route covers 27 SKUs, Zones A-E, and min 99', () => {
   assert.ok(lf.includes('Minimum ₹99'));
 });
 
-test('blocked SKUs cleared after owner confirmation', () => {
+test('all 27 SKUs ready across all 5 channels after owner data', () => {
   const summary = JSON.parse(read('exports/readiness-summary.json'));
   assert.equal(summary.totalSkus, 27);
-  assert.equal(summary.channelReadyCounts.googleMerchantReady, 0);
+  assert.equal(summary.channelReadyCounts.googleMerchantReady, 27);
   assert.equal(summary.channelReadyCounts.metaCatalogueReady, 27);
   assert.equal(summary.channelReadyCounts.whatsappManualReady, 27);
+  assert.equal(summary.channelReadyCounts.ondcReady, 27);
+  assert.equal(summary.channelReadyCounts.indiamartReady, 27);
   assert.equal(summary.blockedSkus.length, 0);
 });
 
