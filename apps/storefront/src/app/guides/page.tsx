@@ -15,6 +15,9 @@ export const metadata: Metadata = {
 };
 
 const GUIDES = [
+  { slug: 'crown-perfumes-attar-price-list', title: 'Complete Price List (27 Products)', desc: 'All 13 perfumes (50ml), 11 attars (10ml), and 3 combos with selling price / MRP.' },
+  { slug: 'best-attar-under-400-india', title: 'Best Attar Under ₹400 in India', desc: 'Alcohol-free 10ml attar oils priced ₹300 to ₹400.' },
+  { slug: 'perfume-under-800-india', title: 'Perfume Under ₹800 in India', desc: '50ml spray perfumes priced ₹500 to ₹800.' },
   { slug: 'attar-vs-perfume', title: 'Attar vs Spray Perfume', desc: 'Compare concentrated oil attars with 50ml mist sprays.' },
   { slug: 'how-to-apply-attar', title: 'How to Apply Attar', desc: 'Simple tips for applying roll-on attar oils safely and cleanly.' },
   { slug: 'how-to-choose-scent', title: 'How to Choose a Scent', desc: 'Pick between fresh, floral, woody, and oud notes.' },
