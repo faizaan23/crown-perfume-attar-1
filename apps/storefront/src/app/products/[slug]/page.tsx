@@ -110,9 +110,16 @@ export default async function ProductPage({
           '@type': 'Offer',
           priceCurrency: 'INR',
           price: priceINR,
+          availability: 'https://schema.org/InStock',
           itemCondition: 'https://schema.org/NewCondition',
           url: `${baseUrl}/products/${slug}`,
           seller: { '@id': `${BUSINESS.siteUrl}/#organization` },
+          hasMerchantReturnPolicy: {
+            '@type': 'MerchantReturnPolicy',
+            applicableCountry: 'IN',
+            returnPolicyCategory: 'https://schema.org/MerchantReturnNotPermitted',
+            merchantReturnLink: `${baseUrl}/returns`,
+          },
           shippingDetails: SHIPPING.zones.map((z) => {
             const [minT, maxT] = z.transitBusinessDays.match(/\d+/g)?.map(Number) ?? [1, 2];
             return {
