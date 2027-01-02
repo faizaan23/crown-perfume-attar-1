@@ -12,7 +12,7 @@ const ZONES = [
 ];
 
 export default function MudeerDashboardPage() {
-  const [tab, setTab] = useState<'overview' | 'prices' | 'shipping' | 'upload'>('overview');
+  const [tab, setTab] = useState<'overview' | 'intelligence' | 'prices' | 'shipping' | 'upload'>('overview');
   const [prices, setPrices] = useState<Record<string, number>>(() => {
     const m: Record<string, number> = {};
     for (const item of SIGNATURE_FRAGRANCES) {
@@ -26,9 +26,20 @@ export default function MudeerDashboardPage() {
   const [optUrl, setOptUrl] = useState<string | null>(null);
   const [optStats, setOptStats] = useState<{ origKB: number; optKB: number; name: string } | null>(null);
 
-  const perfumes = SIGNATURE_FRAGRANCES.filter((i) => i.product.category === 'perfume_50ml').length;
-  const attars = SIGNATURE_FRAGRANCES.filter((i) => i.product.category === 'attar_10ml').length;
-  const combos = SIGNATURE_FRAGRANCES.filter((i) => i.product.category === 'combo_offer').length;
+  const perfumeItems = SIGNATURE_FRAGRANCES.filter((i) => i.product.category === 'perfume_50ml');
+  const attarItems = SIGNATURE_FRAGRANCES.filter((i) => i.product.category === 'attar_10ml');
+  const comboItems = SIGNATURE_FRAGRANCES.filter((i) => i.product.category === 'combo_offer');
+  const perfumes = perfumeItems.length;
+  const attars = attarItems.length;
+  const combos = comboItems.length;
+  const avgPrice = (items: typeof SIGNATURE_FRAGRANCES) =>
+    Math.round(items.reduce((s, i) => s + (prices[i.product.id] ?? 0), 0) / (items.length || 1));
+  const familyCounts = SIGNATURE_FRAGRANCES.reduce<Record<string, number>>((acc, i) => {
+    acc[i.product.olfactoryFamily] = (acc[i.product.olfactoryFamily] ?? 0) + 1;
+    return acc;
+  }, {});
+  const topFamilies = Object.entries(familyCounts).sort((a, b) => b[1] - a[1]).slice(0, 6);
+  const fancyEligible = perfumes + attars;
 
   const zone = ZONES.find((z) => z.id === zoneId) ?? ZONES[0]!;
   const extraSlabs = Math.max(0, Math.ceil((weightGrams - 500) / 500));
@@ -106,6 +117,7 @@ export default function MudeerDashboardPage() {
 
       <nav style={{ display: 'flex', gap: 8, flexWrap: 'wrap', marginBottom: 20 }}>
         <button type="button" style={btn(tab === 'overview')} onClick={() => setTab('overview')}>Overview</button>
+        <button type="button" style={btn(tab === 'intelligence')} onClick={() => setTab('intelligence')}>Smart Intelligence</button>
         <button type="button" style={btn(tab === 'prices')} onClick={() => setTab('prices')}>Price Editor ({SIGNATURE_FRAGRANCES.length})</button>
         <button type="button" style={btn(tab === 'shipping')} onClick={() => setTab('shipping')}>Shipping Calculator</button>
         <button type="button" style={btn(tab === 'upload')} onClick={() => setTab('upload')}>WebP Compressor</button>
@@ -121,6 +133,55 @@ export default function MudeerDashboardPage() {
             <div><strong>WhatsApp &amp; Call:</strong> +91 9825140115 | <strong>Email:</strong> crownperfumeandattar@gmail.com</div>
             <div><strong>Payment:</strong> UPI | <strong>Delivery:</strong> Within one week | <strong>Returns:</strong> Damage only (mandatory opening video)</div>
             <div><strong>Channels Ready:</strong> Google Merchant (27/27), Meta (27/27), WhatsApp (27/27), ONDC (27/27), IndiaMART (27/27)</div>
+          </div>
+        </div>
+      )}
+
+      {tab === 'intelligence' && (
+        <div style={{ display: 'grid', gap: 16 }}>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(210px, 1fr))', gap: 12 }}>
+            <div style={card}><div style={{ fontSize: 11, opacity: 0.7 }}>AVG PERFUME PRICE</div><div style={{ fontSize: 28, fontWeight: 800, color: '#D4AF37' }}>₹{avgPrice(perfumeItems)}</div><div style={{ fontSize: 11, opacity: 0.65 }}>50ml • {perfumes} SKUs</div></div>
+            <div style={card}><div style={{ fontSize: 11, opacity: 0.7 }}>AVG ATTAR PRICE</div><div style={{ fontSize: 28, fontWeight: 800, color: '#D4AF37' }}>₹{avgPrice(attarItems)}</div><div style={{ fontSize: 11, opacity: 0.65 }}>10ml • {attars} SKUs</div></div>
+            <div style={card}><div style={{ fontSize: 11, opacity: 0.7 }}>FANCY BOTTLE (+₹50)</div><div style={{ fontSize: 28, fontWeight: 800 }}>{fancyEligible}</div><div style={{ fontSize: 11, opacity: 0.65 }}>Eligible single SKUs</div></div>
+            <div style={card}><div style={{ fontSize: 11, opacity: 0.7 }}>GSC INDEXED (VERIFIED)</div><div style={{ fontSize: 28, fontWeight: 800, color: '#25D366' }}>59</div><div style={{ fontSize: 11, opacity: 0.65 }}>46 sitemap URLs • 0 orphans</div></div>
+          </div>
+
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: 14 }}>
+            <div style={card}>
+              <h2 style={{ margin: '0 0 12px', color: '#D4AF37', fontSize: 16 }}>Top Scent Families</h2>
+              <div style={{ display: 'grid', gap: 8 }}>
+                {topFamilies.map(([fam, count]) => (
+                  <div key={fam}>
+                    <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: 12, marginBottom: 4 }}>
+                      <span>{fam}</span><strong>{count}</strong>
+                    </div>
+                    <div style={{ height: 6, borderRadius: 99, background: 'rgba(255,255,255,0.08)', overflow: 'hidden' }}>
+                      <div style={{ height: '100%', width: `${Math.min(100, count * 28)}%`, background: '#D4AF37' }} />
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
+
+            <div style={card}>
+              <h2 style={{ margin: '0 0 12px', color: '#D4AF37', fontSize: 16 }}>Live Platform Pulse (Last Verified)</h2>
+              <div style={{ display: 'grid', gap: 8, fontSize: 13, lineHeight: 1.5 }}>
+                <div><strong>GSC (28d):</strong> 6 clicks • 107 impressions • 5.6% CTR • Pos 8.3</div>
+                <div><strong>Merchant (5949023410):</strong> 27/27 uploaded • Free listings Active • 0 issues</div>
+                <div><strong>Cloudflare:</strong> Always Use HTTPS ON • wp-config 403 • Image/Static edge HIT</div>
+                <div><strong>PageSpeed (31 Dec):</strong> Desktop 94 • Mobile 75 (images compressed -2.9MB after)</div>
+              </div>
+            </div>
+          </div>
+
+          <div style={card}>
+            <h2 style={{ margin: '0 0 12px', color: '#D4AF37', fontSize: 16 }}>Smart Action Queue (Owner Priorities)</h2>
+            <div style={{ display: 'grid', gap: 8, fontSize: 13 }}>
+              <div style={{ padding: 10, borderRadius: 10, background: 'rgba(0,0,0,0.35)' }}><strong>2027-01-03:</strong> Recheck Google Merchant Center (5949023410) approval for all 27 Free listings.</div>
+              <div style={{ padding: 10, borderRadius: 10, background: 'rgba(0,0,0,0.35)' }}><strong>2027-01-07:</strong> Recheck GSC Page Indexing &amp; Search Appearance warnings after latest recrawl.</div>
+              <div style={{ padding: 10, borderRadius: 10, background: 'rgba(0,0,0,0.35)' }}><strong>Owner Action:</strong> Manual WhatsApp Business catalogue entry from <code>exports/whatsapp-manual-entry.csv</code> (27 rows).</div>
+              <div style={{ padding: 10, borderRadius: 10, background: 'rgba(0,0,0,0.35)' }}><strong>CA Verification:</strong> Confirm HSN 3303 (GST 18%) vs HSN 3301 before ONDC / IndiaMART filing.</div>
+            </div>
           </div>
         </div>
       )}
